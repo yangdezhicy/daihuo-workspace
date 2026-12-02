@@ -1,0 +1,20 @@
+{
+  "name": "daihuo-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "带货达人工作台：样品、拍摄任务、内容排期、数据复盘一站式管理",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.0",
+    "vite": "^7.0.0"
+  }
+}
