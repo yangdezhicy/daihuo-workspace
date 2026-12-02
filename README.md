@@ -70,8 +70,9 @@
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run build    # 产物在 dist/
-npm run preview  # 预览构建结果
+npm run build        # 产物在 dist/
+npm run build:single # 单文件版，全部内联到 dist-single/index.html（用于发布到 doubao-html 之类只收一个文件的托管）
+npm run preview      # 预览构建结果
 ```
 
 支持 `?tab=samples` 这样的直达参数（`overview` / `samples` / `shoots` / `contents` / `reviews`）。
